@@ -1,4 +1,5 @@
-#### Themes location: `minecraft dir/theme/Name of Theme/Name of Theme.theme.css`
+## Info
+Themes location: `minecraft dir/theme/Name of Theme/Name of Theme.theme.css`
 ! Themes inherits default theme: [default.qss](https://github.com/OneGameKoTT/yokaiLauncher/blob/master/assets/default.qss) !
 ## Element list:
 | Name            			| Element type 	| ID              	|
