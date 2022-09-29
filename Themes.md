@@ -5,7 +5,7 @@ Themes location: `minecraft dir/themes/Name of Theme/Name of Theme.theme.css`
 
 To use resources in theme folder, use `path:`, for example: `background: url("path:assets/back.jpg")`
 
-! background-size not supported, but you can use `background-covered` -- this attribute set only main background, example: `background-covered: "path:assets/back.png"`
+! background-size not supported, but you can use `background-covered` !! this attribute set only main background !! example: `background-covered: "path:assets/back.png"`
 ## Element list
 | Name            			| Element type 	| ID              	|
 |-----------------			|--------------	|-----------------	|
