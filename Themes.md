@@ -1,6 +1,11 @@
 ## Info
 Themes location: `minecraft dir/theme/Name of Theme/Name of Theme.theme.css`
+
 ! Themes inherits default theme: [default.qss](https://github.com/OneGameKoTT/yokaiLauncher/blob/master/assets/default.qss) !
+
+To use resources in theme folder, use `path:`, for example: `background: url("path:assets/back.jpg")`
+
+! background-size not supported, but you can use `background-covered` -- this attribute set only main background, example: `background-covered: "path:assets/back.png"`
 ## Element list
 | Name            			| Element type 	| ID              	|
 |-----------------			|--------------	|-----------------	|
