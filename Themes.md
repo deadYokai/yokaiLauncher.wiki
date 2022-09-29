@@ -1,7 +1,7 @@
 ## Info
 Themes location: `minecraft dir/theme/Name of Theme/Name of Theme.theme.css`
 ! Themes inherits default theme: [default.qss](https://github.com/OneGameKoTT/yokaiLauncher/blob/master/assets/default.qss) !
-## Element list:
+## Element list
 | Name            			| Element type 	| ID              	|
 |-----------------			|--------------	|-----------------	|
 | Main Widget     			| QWidget  	| #ClientForm        	|
