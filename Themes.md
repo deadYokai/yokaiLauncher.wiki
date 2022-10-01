@@ -1,6 +1,8 @@
 ## Info
 Themes location: `minecraft dir/themes/Name of Theme/Name of Theme.theme.css`
 
+Find themes in GitHub by tag: [#yokaiLauncher-theme](https://github.com/topics/yokaiLauncher-theme)
+
 ! Themes inherits default theme: [default.qss](https://github.com/OneGameKoTT/yokaiLauncher/blob/master/assets/default.qss) !
 
 To use resources in theme folder, use `path:`, for example: `background: url("path:assets/back.jpg")`
